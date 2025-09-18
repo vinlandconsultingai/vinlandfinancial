@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <title>Vinland Financial AI – Automate. Scale. Dominate.</title>
+    <meta name="description" content="AI automation agency helping businesses scale with 24/7 customer support, seamless CRM integrations, and automated appointment booking." />
+    <meta property="og:title" content="Vinland Financial AI – Automate. Scale. Dominate." />
+    <meta property="og:description" content="AI automation agency helping businesses scale with 24/7 customer support, seamless CRM integrations, and automated appointment booking." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <style>
+      /* Fallback styles in case CSS doesn't load */
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: 'IBM Plex Mono', 'Courier Prime', 'Courier New', monospace;
+        background-color: #f5f3f0;
+        color: #2d4a3e;
+      }
+      #root {
+        min-height: 100vh;
+      }
+      .loading {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        font-size: 18px;
+        color: #2d4a3e;
+        animation: pulse 2s infinite;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.5; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="loading">
+        <div style="text-align: center;">
+          <div>Loading Vinland Financial AI...</div>
+          <div style="margin-top: 20px; font-size: 14px; opacity: 0.7;">
+            If this takes too long, please refresh the page
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
